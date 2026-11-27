@@ -954,7 +954,7 @@ def gerar_figuras_ieee(out_dir: str):
 
     ax2.set_xlabel("Nível de serviço (%)")
     ax2.set_ylabel("Custo proxy médio (mil)")
-    ax2.set_xlim(82.0, 93.2); ax2.set_ylim(34.0, 51.5)
+    ax2.set_xlim(82.0, 93.2); ax2.set_ylim(34.0, 55.5)
     ax2.grid(True, linestyle=":", alpha=0.55)
     ax2.set_title("(b) Fronteira custo proxy $\\times$ serviço (3 regimes)")
     leg_f2 = [
