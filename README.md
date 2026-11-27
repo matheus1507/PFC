@@ -11,6 +11,7 @@ Repositório oficial do artigo técnico-científico desenvolvido como Projeto Fi
     └── executar_pipeline_completo.py   # Pipeline ponta a ponta (ETL, ML, AMPL/HiGHS, inferência e figuras)
 ```
 ## Pré-requisitos e Licença AMPL Community Edition
+Requer Python 3.13. 
 
 O script utiliza o solver linear **HiGHS** via `amplpy`. A licença gratuita **AMPL Community Edition** (válida para uso acadêmico e no Google Colab) pode ser ativada diretamente pelo gerenciador de módulos do `amplpy`:
 ```bash
