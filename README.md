@@ -43,27 +43,27 @@ Por padrão, o conjunto de dados público Brazilian E-Commerce Public Dataset by
 
 
 
-\-- `tab\_olist\_bruta.csv` e `tab\_resumo\_descritivo.csv` (Tabelas I e II)
+    - `tab\_olist\_bruta.csv` e `tab\_resumo\_descritivo.csv` (Tabelas I e II)
 
 
 
-\-- `tab1\_preditiva\_blindada.csv`, `diagnostico\_m2\_pinball\_cobertura.csv` e `diagnostico\_convergencia\_m2\_porte.csv` (Tabela IV e Seção VII-E)
+    - `tab1\_preditiva\_blindada.csv`, `diagnostico\_m2\_pinball\_cobertura.csv` e `diagnostico\_convergencia\_m2\_porte.csv` (Tabela IV e Seção VII-E)
 
 
 
-\-- `sensibilidade\_resumo.csv`, `sensibilidade\_inferencia\_ic.csv`, `decisoes\_base\_semanal.csv` e `previsoes\_base\_semanal.csv` (Tabelas V e VI)
+    - `sensibilidade\_resumo.csv`, `sensibilidade\_inferencia\_ic.csv`, `decisoes\_base\_semanal.csv` e `previsoes\_base\_semanal.csv` (Tabelas V e VI)
 
 
 
-\-- `h3\_estratos\_completo.csv` (Tabela VII, incluindo o DiD)
+    - `h3\_estratos\_completo.csv` (Tabela VII, incluindo o DiD)
 
 
 
-\-- `calibracao\_quantis\_treino\_teste.csv`, `grade\_custo\_penalidade.csv`, `exemplo\_sp\_sp\_resumo.csv`, `exemplo\_sp\_sp\_cenarios.csv`, `eda\_serie\_semanal.csv`, `eda\_corredores.csv`
+    - `calibracao\_quantis\_treino\_teste.csv`, `grade\_custo\_penalidade.csv`, `exemplo\_sp\_sp\_resumo.csv`, `exemplo\_sp\_sp\_cenarios.csv`, `eda\_serie\_semanal.csv`, `eda\_corredores.csv`
 
 
 
-\-- `env\_versoes.csv`, `requirements\_freeze.txt` e `tempos\_solver\_ampl.csv` (Tabela VIII)
+    - `env\_versoes.csv`, `requirements\_freeze.txt` e `tempos\_solver\_ampl.csv` (Tabela VIII)
 
 
 
@@ -71,5 +71,5 @@ Por padrão, o conjunto de dados público Brazilian E-Commerce Public Dataset by
 
 
 
-\-- `fig\_linha\_tempo\_decisao` (Fig. 1), `fig1\_matriz\_od\_esparsidade` (Fig. 2), `fig\_pipeline\_completo` (Fig. 3), `fig2\_protocolo\_origem\_movel` (Fig. 4), `fig5\_forest\_plot\_pareado` (Fig. 5), `fig7\_fronteira\_custo\_servico` (Fig. 6), `fig6\_custo\_razao\_penalidade` (Fig. 7), `fig3\_mecanismo\_jornaleiro\_spsp` (Fig. 8), `fig4\_calibracao\_quantis` (Fig. 9) e `figA1\_custo\_semanal\_apendice` (Fig. 10).
+    - `fig\_linha\_tempo\_decisao` (Fig. 1), `fig1\_matriz\_od\_esparsidade` (Fig. 2), `fig\_pipeline\_completo` (Fig. 3), `fig2\_protocolo\_origem\_movel` (Fig. 4), `fig5\_forest\_plot\_pareado` (Fig. 5), `fig7\_fronteira\_custo\_servico` (Fig. 6), `fig6\_custo\_razao\_penalidade` (Fig. 7), `fig3\_mecanismo\_jornaleiro\_spsp` (Fig. 8), `fig4\_calibracao\_quantis` (Fig. 9) e `figA1\_custo\_semanal\_apendice` (Fig. 10).
 
